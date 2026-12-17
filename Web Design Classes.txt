@@ -1,0 +1,153 @@
+Basic Concepts
+
+1. Website
+- A website is a collection of web pages.
+- We can access a website through the internet using a web browser.
+
+2. Web Pages
+- A web page is a collection of elements, such as:
+  - Images
+  - Links
+  - Videos
+  - Text
+  - Buttons
+  - Headings
+
+2. Internet
+- We can access websites using the internet.
+- It also allows machines to communicate with each other.
+
+3. Browser
+- We can access different kinds of websites using a web browser.
+- A browser is also known as desktop software/application.
+
+
+
+Domain Name
+
+Example: https://www.infoviaan.com
+	Subdomain name + Top-Level Domain (TLD) = Domain name
+
+## 3. TLDs (Top-Level Domains)
+
+TLDs tell us the purpose of a website or the country it belongs to.
+
+| TLD | Purpose
+| `.com` | Commercial |
+| `.in` | India
+| `.org` | Organization – traditionally used by non-profit organizations, charities and open-source projects |
+| `.co.in` | Company in India |
+| `.gov` | Government |
+| `.us` | United States |
+| `.uk` | United Kingdom |
+| `.pk` | Pakistan |
+
+WWW – World Wide Web: We can access the website from anywhere.
+
+6) URL – https://www.infoviaan.com/about) [UNIVERSAL RESOURCE LOCATOR]: It is a full name to identify a website or locate web page.
+
+     Protocol – It is a collection of a set of rules and is used for better communication:
+
+   * http – Hyper Text Transfer Protocol
+   * https – Hyper Text Transfer Protocol with ssl – Secure Sockets Layer
+   * ftp – File Transfer Protocol
+   * smtp – Simple Mail Transfer Protocol
+
+	7) Client – A client is a machine or process where the request and response are performed.
+
+	8) Server – A server is a computer or software program that provides resources, data, or services to other computers.
+
+----------------------------------------------16-Dec-2026------------------------------------------------------
+
+
+
+9) SDLC - Software development life cycle
+Requirement analysis    - SRS
+Designing               - UI/UX
+Coding / implementation - DB, frontend, backend
+Testing                 - unit
+Deployment              - DevOps
+Maintenances            - all
+
+HTML :- Hypertext Markup language - It is allows to create the structure or skeleton of the web pages
+and it is developed by tim berners lee - 1989-90s_1st version
+then the 5th version was introduce in_2008 - 2014 completed
+
+it is not a programming language it is a markup language
+
+Hypertext - text with links - clickable links
+Markup - special tags <p> <h1> <img> - kya contain show karna hai aur kese karna hai
+language - is set of rules help to build clean website.
+
+
+
+******************** HTML TOPICS ********************
+
+1) What is Website ?
+A website is a collection of related web pages and their content, and it is accessible via the internet through a unique domain name or web address.
+These pages are stored on a web server.
+
+1) what is pages
+A web page is a Web document that is accessed in a web browser => HTML + CSS + Javascript = webpage
+
+1) What is HTML?
+HTML stands for HyperText Markup Language, the standard language used to create and structure all content on the web.
+we use "tags" to define elements like headings. paragraphs, images, and links.
+
+#) Boiler plate code:
+<!doctype html>
+<html lang="en">
+<head>
+
+
+<!doctype html>
+Ye browser ko batata hai: HTML5 document hai. Simple aur short. Hamesha first line pe rakhna.
+
+<html lang="en">
+Root element. lang="en" accessibility aur SEO ke liye useful hai (screen readers ko help karta hai). Agar Hindi mein ho to lang="hi" rakh sakte ho...
+
+<head> ... </head>
+Head me page ka metadata rakha jata hai — title, meta tags, links to CSS, favicons, etc Ye content page par directly visible nahi hota.
+
+<meta charset="utf-8" />
+Character encoding. UTF-8 sab languages support karta hai (Hindi characters bhi). Agar skip karoge to accent/emoji/Devnagari wrong render ho sakti hai.
+
+<title>My First Page</title>
+Browser tab me jo dikhega. SEO aur usability ke liye important.
+
+<body> ... </body>
+Jo content page pe visible hoga — headings, paragraphs, images, buttons, etc.
+
+
+1 Heading Tags
+  1.1) <h1>-----</h1>
+  1.2) <h2>-----</h2>
+  1.3) <h3>-----</h3>
+  1.4) <h4>-----</h4>
+  1.5) <h5>-----</h5>
+  1.6) <h6>-----</h6>
+
+2. Paragraph Tags
+  2.1) <p> ---- </p>
+  2.2) <pre> ---- </pre> - for Whitespaces
+  2.3) <br> - line break
+  2.4) <hr> color="red" size="4" <= attributes
+
+
+1) Installation - vs code editor
+
+2) Boiler plate code
+<!DOCTYPE html>  - * It is indicate or define or tell to browser which version we used
+<html>           - * it is a root element of the page
+<head>           - * it is contains meta information about the document and title
+<title> My First Page </title> - * it is show in the web browser title bar
+<meta charset="UTF-8"> - * Specifies the character encoding supports nearly all characters and symbols worldwide
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> - * This is crucial for responsive design.
+</head>
+<body>           - * it is contains the visible main content
+</body>
+</html>
+
+
+
+
